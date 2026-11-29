@@ -1,0 +1,24 @@
+{
+  "ciks": 14689,
+  "filed_from": "2009-01-01",
+  "filed_to": "2020-03-31",
+  "parts": [
+    {
+      "bytes": 16872123,
+      "ciks": 14689,
+      "file": "light_pack_01.json",
+      "sha256": "529d9de9070a3e2349351dda06fd031cfd84f549abcc7102130f1fbfa2528edf"
+    }
+  ],
+  "pool_sha256": "7789d83952c52b02ed943fca6a9034835dd6492345a38ee35ab0a072e1b47df5",
+  "stats": {
+    "no_companyfacts": 2894,
+    "no_float": 5167,
+    "no_shares": 3432,
+    "pool_kept": 14689,
+    "rows_cover": 220211,
+    "rows_diluted": 9231
+  },
+  "table_sha256": "00c22961334ff39b2be890dfe3d53595e0bc9a142ea8aafce482f96d55e7c3c7",
+  "version": "light-2"
+}
